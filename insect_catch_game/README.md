@@ -2,10 +2,10 @@
 
 An interactive and fun browser-based game developed using HTML, CSS, and JavaScript. Players can choose their favourite insect, catch randomly appearing insects, and increase their score while enjoying an engaging gaming experience.
 
+🎮 Live Demo
 
-## 🎥 Demo Video
-
-[▶️ Watch Project Demonstration](ADD_YOUR_VIDEO_LINK_HERE)
+▶️ Play Insect Catch Game
+https://4tcxyw.csb.app/
 
 ---
 
