@@ -2,6 +2,10 @@
 
 A simple web-based drawing application that allows users to draw on a canvas, adjust brush size, change colors, and clear their artwork. Built with vanilla JavaScript, HTML, and CSS.
 
+
+Live Demo :
+https://945pc2.csb.app/ 
+
 ## Features
 
 - **Canvas Drawing:** Draw freehand on an 800x700px canvas using your mouse.
